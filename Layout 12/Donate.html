@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Donate</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <style>
+    /* Underline active/hover effect */
+    .nav-link {
+      font-size: 27px;
+      margin: 0 10px;
+      position: relative;
+      max-width:1400px;
+    }
+
+    .nav-link.active::after,
+    .nav-link:hover::after {
+      content: "";
+      position: absolute;
+      bottom: -4px;
+      left: 0;
+      width: 100%;
+      height: 2px;
+      background-color: black;
+    }
+
+    /* Donate Now Button */
+    .donate-btn {
+      background: #184da8;
+      color: white !important;
+      padding: 8px 20px;
+      border-radius: 8px;
+      font-weight: 600;
+    }
+    .donate-btn:hover {
+      background: #0f3b84;
+    }
+/*2*/
+.donation-header {
+    max-width: 1600px;
+    margin: 40px auto;
+    padding: 0 20px;
+    font-family: Arial, sans-serif;
+}
+
+.donation-header h2 {
+    font-size: 40px;
+    font-weight: 23px;
+    color: #111;
+    margin-bottom: 15px;
+}
+
+.donation-header p {
+    font-size: 27px;
+    line-height: 1.6;
+    color: #555;
+    max-width: 1600px;
+}
+/*3*/
+.container {
+    width: 100%;
+    max-width: 1200px;
+}
+
+h2, h3 {
+    margin-bottom: 15px;
+}
+
+.input-box {
+    width: 100%;
+    padding: 15px;
+    margin-bottom: 20px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    font-size: 16px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.amount-box {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.amount-btn {
+    padding: 12px 25px;
+    border: none;
+    background: #fff;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 16px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    transition: 0.2s;
+}
+
+.amount-btn.active {
+    background: #2c7dff;
+    color: white;
+}
+
+.amount-btn:hover {
+    transform: scale(1.05);
+}
+
+/* Responsive layout */
+@media (max-width: 600px) {
+    .amount-box {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .amount-btn {
+        width: 100%;
+        text-align: center;
+    }
+}
+/*4*/
+.donation-amount button {
+      border-radius: 12px;
+      padding: 10px 25px;
+      font-weight: 600;
+      border: none;
+      background: #f3f3f3;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.08);
+      transition: 0.3s ease;
+      max-width: 1200px;
+    }
+
+    .donation-amount button.active,
+    .donation-amount button:hover {
+      background: #1d4ed8;
+      color: #fff;
+      transform: translateY(-2px);
+    }
+
+    .custom-input {
+      display: none;
+      margin-top: 12px;
+    }
+
+    #donateBtn {
+      padding: 14px 35px;
+      background: #1e3a8a;
+      color: #fff;
+      font-size: 1.1rem;
+      border-radius: 12px;
+      border: none;
+      transition: 0.3s ease;
+    }
+
+    #donateBtn:hover {
+      background: #16378a;
+    }
+
+  </style>
+</head>
+
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg bg-white shadow-sm py-2">
+  <div class="container">
+
+    <!-- Logo -->
+    <a class="navbar-brand fw-bold" href="#">
+      HopeHands Foundation
+    </a>
+
+    <!-- Mobile Toggle -->
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+      data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <!-- Menu Items -->
+    <div class="collapse navbar-collapse justify-content-center" id="navbarNav">
+      <ul class="navbar-nav mb-2 mb-lg-0">
+
+        <li class="nav-item">
+          <a class="nav-link" href="Home.html">Home</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="About.html">About Us</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="Causes.html">Causes</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link active" href="Donate.html">Donate</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="Contact.html">Contact</a>
+        </li>
+
+      </ul>
+    </div>
+
+    <!-- Donate Button -->
+    <a href="#" class="btn donate-btn ms-lg-3">Donate Now</a>
+
+  </div>
+</nav>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+<section class="donation-header">
+    <h2>Make a Difference Today</h2>
+    <p>
+        Your generous donation will help us continue our mission to support communities in need. 
+        Choose an amount below or enter a custom amount to make a secure donation.
+    </p>
+</section>
+
+<div class="container">
+    <h2>Donor Information</h2>
+
+    <input type="text" class="input-box" placeholder="Name">
+    <input type="email" class="input-box" placeholder="Email">
+    <input type="text" class="input-box" placeholder="Address">
+
+   
+</div>
+
+<script>const buttons = document.querySelectorAll(".amount-btn");
+const customInput1 = document.getElementById("custom-amount");
+
+buttons.forEach(btn => {
+    btn.addEventListener("click", () => {
+
+        buttons.forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+
+        if (btn.classList.contains("custom")) {
+            customInput.style.display = "block";
+            customInput.focus();
+        } else {
+            customInput.style.display = "none";
+        }
+    });
+});
+</script>
+
+<div class="container py-5">
+
+    <div class="row justify-content-between align-items-start">
+      <!-- Left Section -->
+      <div class="col-md-6">
+        <h4 class="fw-bold mb-4">Select Donation Amount</h4>
+
+        <div class="donation-amount d-flex flex-wrap gap-3 mb-4">
+          <button class="amount-btn" data-amount="500">₹500</button>
+          <button class="amount-btn" data-amount="1000">₹1000</button>
+          <button class="amount-btn" data-amount="2000">₹2000</button>
+          <button class="amount-btn" data-amount="custom">Custom</button>
+        </div>
+
+        <!-- Custom Input -->
+        <input
+          type="number"
+          id="customAmount"
+          class="form-control custom-input"
+          placeholder="Enter custom amount"
+        />
+
+        <!-- Cause Dropdown -->
+        <div class="mt-4">
+          <select class="form-select py-2 shadow-sm" id="causeSelect">
+            <option selected disabled>Select a Cause</option>
+            <option>Education Support</option>
+            <option>Medical Help</option>
+            <option>Women Empowerment</option>
+            <option>Child Care</option>
+            <option>Disaster Relief</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- Right Section -->
+      <div class="col-md-4 text-center mt-5 mt-md-0">
+        <button id="donateBtn">Donate Securely</button>
+        <p class="text-muted mt-3">
+          Your donation is safe with us. We use secure payment processing.
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- Custom JS -->
+  <script>
+    const amountButtons = document.querySelectorAll(".amount-btn");
+    const customInput = document.getElementById("customAmount");
+
+    amountButtons.forEach(btn => {
+      btn.addEventListener("click", () => {
+        
+        amountButtons.forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+
+        if (btn.dataset.amount === "custom") {
+          customInput.style.display = "block";
+        } else {
+          customInput.style.display = "none";
+          customInput.value = "";
+        }
+      });
+    });
+  </script>
+
+
+
+<footer class="footer mt-auto py-4 bg-light text-center">
+    <div class="container">
+        <div class="row mb-3">
+            <div class="col"><a href="#" class="text-secondary text-decoration-none">About Us</a></div>
+            <div class="col"><a href="#" class="text-secondary text-decoration-none">Our Programs</a></div>
+            <div class="col"><a href="#" class="text-secondary text-decoration-none">Volunteer</a></div>
+            <div class="col"><a href="#" class="text-secondary text-decoration-none">Donate</a></div>
+            <div class="col"><a href="#" class="text-secondary text-decoration-none">Contact</a></div>
+        </div>
+        <div class="social-icons mb-3">
+            <a href="#" class="text-secondary me-3"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" class="text-secondary me-3"><i class="fab fa-twitter"></i></a>
+            <a href="#" class="text-secondary me-3"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="text-secondary"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+        <p class="text-muted small">© 2024 HopeHands Foundation. All rights reserved.</p>
+    </div>
+</footer>
+
+
+</body>
+</html>

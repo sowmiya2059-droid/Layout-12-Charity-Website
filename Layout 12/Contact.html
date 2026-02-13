@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <style>
+    /* Underline active/hover effect */
+    .nav-link {
+      font-size: 27px;
+      margin: 0 10px;
+      position: relative;
+      max-width:1400px;
+    }
+
+    .nav-link.active::after,
+    .nav-link:hover::after {
+      content: "";
+      position: absolute;
+      bottom: -4px;
+      left: 0;
+      width: 100%;
+      height: 2px;
+      background-color: black;
+    }
+
+    /* Donate Now Button */
+    .donate-btn {
+      background: #184da8;
+      color: white !important;
+      padding: 8px 20px;
+      border-radius: 8px;
+      font-weight: 600;
+    }
+    .donate-btn:hover {
+      background: #0f3b84;
+    }
+/*2*/
+.container1{
+    width: 1600px;
+    height: auto;
+    align-items: center;
+}
+.contact-box {
+      background: #fff;
+      border-radius: 10px;
+      padding: 10px 18px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 10px;
+      white-space: nowrap;
+      font-size: 27px;
+    }
+
+    .trust-badge {
+      border-radius: 25px;
+      padding: 6px 16px;
+      border-width: 1.6px !important;
+      font-weight: 500;
+      font-size: 27px;
+    }
+
+ 
+ </style>
+</head>
+
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg bg-white shadow-sm py-2">
+  <div class="container">
+
+    <!-- Logo -->
+    <a class="navbar-brand fw-bold" href="#">
+      HopeHands Foundation
+    </a>
+
+    <!-- Mobile Toggle -->
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+      data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <!-- Menu Items -->
+    <div class="collapse navbar-collapse justify-content-center" id="navbarNav">
+      <ul class="navbar-nav mb-2 mb-lg-0">
+
+        <li class="nav-item">
+          <a class="nav-link" href="Home.html">Home</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="About.html">About Us</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="Causes.html">Causes</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="Donate.html">Donate</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link active" href="Contact.html">Contact</a>
+        </li>
+
+      </ul>
+    </div>
+
+    <!-- Donate Button -->
+    <a href="#" class="btn donate-btn ms-lg-3">Donate Now</a>
+
+  </div>
+</nav>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- CONTACT SECTION -->
+<div class="container text-center py-5">
+
+  <h5 class="fw-bold mb-4 size-18px">Get in Touch With Us</h5><br><br>
+
+  <div class="d-flex flex-wrap justify-content-center gap-3">
+
+    <!-- Email -->
+    <div class="contact-box">
+      <i class="bi bi-envelope"></i>
+      support@hopehands.org
+    </div>
+
+    <!-- Phone -->
+    <div class="contact-box">
+      <i class="bi bi-telephone"></i>
+      +91 98765 43210
+    </div>
+
+    <!-- Location -->
+    <div class="contact-box">
+      <i class="bi bi-geo-alt"></i>
+      Chennai, India
+    </div>
+
+  </div>
+</div>
+<br><br>
+<!-- MAP SECTION --> 
+ <div class="container1">
+<img src="Depth 5, Frame 3.jpg" alt="depth 5">
+</div>
+
+<!-- SUPPORT & TRUST SECTION -->
+<div class="container py-5">
+
+  <h5 class="fw-semibold size-22px">Support & Trust</h5>
+  <p class="text-muted font-size="18px" >
+    We believe in transparency, trust, and people-powered change. Every volunteer helps us move closer to a better future.
+  </p>
+
+  <div class="d-flex flex-wrap gap-3">
+
+    <span class="trust-badge border border-success text-success">
+      Trusted by Volunteers
+    </span>
+
+    <span class="trust-badge border border-primary text-primary">
+      Community Support
+    </span>
+
+    <span class="trust-badge border border-danger text-danger">
+      Making a Difference
+    </span>
+
+  </div>
+</div>
+
+<!-- Bootstrap Icons + JS -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+
+
+<footer class="footer mt-auto py-4 bg-light text-center">
+    <div class="container">
+        <div class="row mb-3">
+            <div class="col"><a href="#" class="text-secondary text-decoration-none">About Us</a></div>
+            <div class="col"><a href="#" class="text-secondary text-decoration-none">Our Programs</a></div>
+            <div class="col"><a href="#" class="text-secondary text-decoration-none">Volunteer</a></div>
+            <div class="col"><a href="#" class="text-secondary text-decoration-none">Donate</a></div>
+            <div class="col"><a href="#" class="text-secondary text-decoration-none">Contact</a></div>
+        </div>
+        <div class="social-icons mb-3">
+            <a href="#" class="text-secondary me-3"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" class="text-secondary me-3"><i class="fab fa-twitter"></i></a>
+            <a href="#" class="text-secondary me-3"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="text-secondary"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+        <p class="text-muted small">© 2024 HopeHands Foundation. All rights reserved.</p>
+    </div>
+</footer>
+
+
+</body>
+</html>

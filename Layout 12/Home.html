@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Home</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+    <style>
+      /*1*/
+      .nav-link {
+    font-size: 17px;
+    color: #000;
+}
+
+.nav-link:hover {
+    color: #1d3fae;
+}
+
+.btn-primary {
+    background-color: #1d3fae;
+    border-radius: 8px;
+}
+/*2*/
+/* FULLSCREEN HERO */
+.hero-section {
+    height: 100vh;
+    background: url(Depth\ 6\,\ Frame\ 5.jpg) center/cover no-repeat;
+    position: relative;
+}
+
+/* DARK OVERLAY */
+.hero-section .overlay {
+    position: absolute;
+    top: 0; left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.45);
+}
+
+/* TEXT ABOVE OVERLAY */
+.hero-content {
+    position: relative;
+    max-width: 700px;
+}
+/*3*/
+.mission-section {
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        .mission-title {
+            font-size: 26px;
+            font-weight: 600;
+            margin-bottom: 25px;
+        }
+
+        .mission-text {
+            font-size: 20px;
+            line-height: 1.7;
+            max-width: 1100px;
+            margin: 0 auto;
+        }
+
+        .causes-title {
+            margin-top: 60px;
+            font-size: 26px;
+            font-weight: 600;
+            text-align: center;
+        }
+/*4*/
+.cause-card {
+    border-radius: 15px;
+    overflow: hidden;
+    transition: 0.3s ease-in-out;
+}
+
+.cause-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.cause-card img {
+    height: 200px;
+    object-fit: cover;
+}
+
+.btn-primary {
+    background-color: #1E3A8A; /* Same dark blue */
+    border: none;
+    border-radius: 10px;
+}
+
+.btn-light {
+    border-radius: 10px;
+}
+
+.container {
+    max-width: 1250px;
+}
+/*5*/
+.impact-box {
+    background: #f4f4f8;
+    border-radius: 15px;
+    transition: .3s ease-in-out;
+}
+
+.impact-box:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.impact-section {
+    max-width: 1200px;
+}
+/*6*/
+body {
+    background-color: #f8f9fa;
+}
+
+.testimonial-card {
+    border: none;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    transition: transform 0.3s ease;
+}
+
+.testimonial-card:hover {
+    transform: translateY(-5px);
+}
+
+.user-img {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.stars {
+    color: #000;
+    font-size: 0.9rem;
+}
+
+.card-text {
+    font-size: 0.95rem;
+    color: #333;
+    line-height: 1.5;
+}
+
+.footer {
+    border-top: 1px solid #dee2e6;
+}
+
+
+    </style>
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg bg-white shadow-sm py-2">
+    <div class="container">
+
+        <!-- LOGO -->
+        <a class="navbar-brand d-flex align-items-center gap-2" href="#">
+            <img src="https://cdn-icons-png.flaticon.com/512/1828/1828884.png" width="22">
+            <strong>HopeHands Foundation</strong>
+        </a>
+
+        <!-- Hamburger Menu -->
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- CENTER LINKS + RIGHT BUTTON -->
+        <div class="collapse navbar-collapse" id="navbarNav">
+
+            <!-- CENTER MENU -->
+            <ul class="navbar-nav mx-auto gap-4">
+                <li class="nav-item"><a class="nav-link fw-semibold" href="Home.html">Home</a></li>
+                <li class="nav-item"><a class="nav-link fw-semibold" href="About.html">About Us</a></li>
+                <li class="nav-item"><a class="nav-link fw-semibold" href="Causes.html">Causes</a></li>
+                <li class="nav-item"><a class="nav-link fw-semibold" href="Donate.html">Donate</a></li>
+                <li class="nav-item"><a class="nav-link fw-semibold" href="Contact.html">Contact</a></li>
+            </ul>
+
+            <!-- DONATE NOW BUTTON -->
+            <a href="#donationSection" class="btn btn-primary px-4 fw-bold">
+                Donate Now
+            </a>
+
+        </div>
+    </div>
+</nav>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- HERO SECTION -->
+<section class="hero-section d-flex align-items-center justify-content-center text-center">
+    <div class="overlay"></div>
+
+    <div class="hero-content text-white">
+        <h1 class="fw-bold display-4">Together, We Can Change Lives</h1>
+
+        <p class="lead mt-3 mb-4">
+            Your kindness today can bring hope, health, and happiness to someone in need.
+        </p>
+
+        <div class="d-flex justify-content-center gap-3">
+            <a href="#donationSection" class="btn btn-primary btn-lg px-4 fw-bold">
+                Donate Now
+            </a>
+
+            <a href="#volunteer" class="btn btn-light btn-lg px-4 fw-bold">
+                Become a Volunteer
+            </a>
+        </div>
+    </div>
+</section>
+
+
+<!-- Optional Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script>document.querySelectorAll("a[href^='#']").forEach(link => {
+    link.addEventListener("click", function(e) {
+        const target = document.querySelector(this.getAttribute("href"));
+        if (target) {
+            e.preventDefault();
+            target.scrollIntoView({ behavior: "smooth" });
+        }
+    });
+});
+</script>
+
+<!-- Mission Section -->
+    <section class="mission-section">
+        <h2 class="mission-title">Our Mission</h2>
+
+        <p class="mission-text">
+            At HopeHands Foundation, our mission is to empower communities and transform lives 
+            through compassionate action and sustainable solutions. We are dedicated to providing 
+            essential resources, fostering education, and promoting well-being for those facing 
+            adversity. Together, we strive to build a brighter future, one hand at a time.
+        </p>
+
+        <h2 class="causes-title">Our Causes</h2>
+    </section>
+
+<!-- Causes Section -->
+<section class="container my-5">
+    <div class="row g-4">
+
+        <!-- Card 1 -->
+        <div class="col-md-3">
+            <div class="card cause-card h-100 shadow-sm">
+                <img src="Depth 7, Frame 1.jpg" class="card-img-top rounded" alt="">
+                <div class="card-body">
+                    <h5 class="card-title">Education for Children</h5>
+                    <p class="card-text">
+                        Providing quality education and resources to underprivileged children,
+                        ensuring they have the opportunity to succeed.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="col-md-3">
+            <div class="card cause-card h-100 shadow-sm">
+                <img src="Depth 7, Frame 3.jpg" class="card-img-top rounded" alt="">
+                <div class="card-body">
+                    <h5 class="card-title">Medical Support</h5>
+                    <p class="card-text">
+                        Offering medical assistance and healthcare support to those in need,
+                        ensuring access to essential medical services.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="col-md-3">
+            <div class="card cause-card h-100 shadow-sm">
+                <img src="Depth 7, Frame 2.jpg" class="card-img-top rounded" alt="">
+                <div class="card-body">
+                    <h5 class="card-title">Food & Shelter</h5>
+                    <p class="card-text">
+                        Providing food, shelter, and basic necessities to individuals and families
+                        facing hardship and homelessness.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="col-md-3">
+            <div class="card cause-card h-100 shadow-sm">
+                <img src="Depth 7, Frame 0.jpg" class="card-img-top rounded" alt="">
+                <div class="card-body">
+                    <h5 class="card-title">Disaster Relief</h5>
+                    <p class="card-text">
+                        Responding swiftly to natural disasters and providing immediate relief
+                        and long-term support to affected communities.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+    </div>
+<!-- Buttons -->
+    <div class="text-center mt-5">
+        <button class="btn btn-primary px-5 py-2 fw-bold shadow-sm">Donate</button>
+        <button class="btn btn-light px-5 py-2 fw-bold shadow-sm ms-3">Learn More</button>
+    </div>
+</section>
+
+<section class="impact-section container my-5">
+
+    <h3 class="text-center fw-bold mb-4">Impact Section</h3>
+
+    <div class="row g-4 justify-content-center">
+
+        <!-- Box 1 -->
+        <div class="col-md-4">
+            <div class="impact-box shadow-sm p-4 text-center">
+                <p class="fw-semibold mb-1">Lives Helped</p>
+                <h4 class="fw-bold">10,000+</h4>
+            </div>
+        </div>
+
+        <!-- Box 2 -->
+        <div class="col-md-4">
+            <div class="impact-box shadow-sm p-4 text-center">
+                <p class="fw-semibold mb-1">Volunteers</p>
+                <h4 class="fw-bold">500+</h4>
+            </div>
+        </div>
+
+        <!-- Box 3 -->
+        <div class="col-md-4">
+            <div class="impact-box shadow-sm p-4 text-center">
+                <p class="fw-semibold mb-1">Projects Completed</p>
+                <h4 class="fw-bold">120+</h4>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<section class="py-5 bg-light">
+  <div class="container">
+    <h2 class="text-center mb-5">Stories / Testimonials</h2>
+    <div class="row g-4">
+      <!-- Testimonial Card 1 -->
+      <div class="col-md-4">
+        <div class="card h-100 shadow-sm border-0 p-3">
+          <div class="d-flex align-items-center mb-3">
+            <img src="User 1.png" class="rounded-circle me-3" width="50" height="50" alt="Sophia Carter">
+            <div>
+              <h6 class="mb-0">Sophia Carter</h6>
+              <small class="text-muted">2023-08-15</small>
+            </div>
+          </div>
+          <div class="mb-2 text-warning">★★★★★</div>
+          <p class="card-text">"HopeHands Foundation has truly made a difference in my life. Their support helped me get back on my feet during a difficult time."</p>
+          <div class="mt-auto d-flex gap-3 text-muted">
+             <span><i class="bi bi-hand-thumbs-up"></i> 12</span>
+             <span><i class="bi bi-hand-thumbs-down"></i> 2</span>
+          </div>
+        </div>
+      </div>
+      <!-- Repeat for other cards... -->
+         <!-- Testimonial Card 1 -->
+      <div class="col-md-4">
+        <div class="card h-100 shadow-sm border-0 p-3">
+          <div class="d-flex align-items-center mb-3">
+            <img src="User2.png" class="rounded-circle me-3" width="50" height="50" alt="Sophia Carter">
+            <div>
+              <h6 class="mb-0">Ethan Bennett</h6>
+              <small class="text-muted">2023-07-22</small>
+            </div>
+          </div>
+          <div class="mb-2 text-warning">★★★★★</div>
+          <p class="card-text">"Volunteering with HopeHands has been an incredibly rewarding experience. Seeing the impact we make is truly inspiring."</p>
+          <div class="mt-auto d-flex gap-3 text-muted">
+             <span><i class="bi bi-hand-thumbs-up"></i> 15</span>
+             <span><i class="bi bi-hand-thumbs-down"></i> 1</span>
+          </div>
+        </div>
+      </div>
+        <!-- Testimonial Card 1 -->
+      <div class="col-md-4">
+        <div class="card h-100 shadow-sm border-0 p-3">
+          <div class="d-flex align-items-center mb-3">
+            <img src="User3.png" class="rounded-circle me-3" width="50" height="50" alt="Sophia Carter">
+            <div>
+              <h6 class="mb-0">Olivia Hayes</h6>
+              <small class="text-muted">2023-06-10</small>
+            </div>
+          </div>
+          <div class="mb-2 text-warning">★★★★★</div>
+          <p class="card-text">"The dedicated and compassion of HopeHands Foundation are unmatched. They are a beacon of hope for so many."</p>
+          <div class="mt-auto d-flex gap-3 text-muted">
+             <span><i class="bi bi-hand-thumbs-up"></i> 10</span>
+             <span><i class="bi bi-hand-thumbs-down"></i> 3</span>
+          </div>
+        </div>
+      </div>
+      
+    </div>
+  </div>
+</section>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HopeHands Testimonials</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net" rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<section class="testimonial-section py-5">
+    <div class="container">
+        <div class="row g-4" id="testimonial-container">
+            <!-- Cards will be injected here by JavaScript -->
+        </div>
+    </div>
+</section>
+
+<footer class="footer mt-auto py-4 bg-light text-center">
+    <div class="container">
+        <div class="row mb-3">
+            <div class="col"><a href="#" class="text-secondary text-decoration-none">About Us</a></div>
+            <div class="col"><a href="#" class="text-secondary text-decoration-none">Our Programs</a></div>
+            <div class="col"><a href="#" class="text-secondary text-decoration-none">Volunteer</a></div>
+            <div class="col"><a href="#" class="text-secondary text-decoration-none">Donate</a></div>
+            <div class="col"><a href="#" class="text-secondary text-decoration-none">Contact</a></div>
+        </div>
+        <div class="social-icons mb-3">
+            <a href="#" class="text-secondary me-3"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" class="text-secondary me-3"><i class="fab fa-twitter"></i></a>
+            <a href="#" class="text-secondary me-3"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="text-secondary"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+        <p class="text-muted small">© 2024 HopeHands Foundation. All rights reserved.</p>
+    </div>
+</footer>
+
+
+</body>
+</html>
